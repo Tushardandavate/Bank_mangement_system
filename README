@@ -1,0 +1,40 @@
+# 🏦 Bank Management System
+
+A simple console-based Bank Management System developed using Python and JSON. This project allows users to create bank accounts, deposit money, withdraw money, view account details, update personal information, and delete accounts.
+
+The project demonstrates the practical implementation of Python Object-Oriented Programming (OOP), file handling, data structures, and exception handling.
+
+## 🚀 Features
+
+- **Create Account:** Create a new bank account with customer details.
+- **Deposit Money:** Deposit money into an existing account.
+- **Withdraw Money:** Withdraw money after account authentication.
+- **Show Account Details:** View customer information and available balance.
+- **Update Account Details:** Update name, email, and PIN.
+- **Delete Account:** Delete an existing account after confirmation.
+- **Unique Account Number:** Automatically generate random account numbers.
+- **Data Persistence:** Store customer records permanently using JSON.
+- **Input Validation:** Validate age, PIN, and transaction amounts.
+- **Menu-Driven System:** Perform multiple banking operations without restarting the application.
+
+## 🛠️ Technologies Used
+
+- Python 3
+- JSON
+- Random Module
+- String Module
+- pathlib Module
+
+## 📂 Project Structure
+
+```text
+Bank-Management-System/
+│
+├── main.py
+├── data.json
+└── README.md
+```
+
+
+*Note: The JSON database file is created automatically when the first account is saved.*
+
